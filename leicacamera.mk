@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-LEICA_CAMERA_PATH := vendor/tecno/leicacamera
+LEICA_CAMERA_PATH := vendor/infinix/leicacamera
 
 PRODUCT_SOONG_NAMESPACES += $(LEICA_CAMERA_PATH)
 
@@ -28,11 +28,5 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
 
 # Vendor properties
 PRODUCT_VENDOR_PROPERTIES += \
-    persist.vendor.camera.enableAdvanceFeatures=0x3E7 \
-    persist.vendor.camera.multicam=TRUE \
-    persist.vendor.camera.multicam.fpsmatch=TRUE \
-    persist.vendor.camera.multicam.framesync=1 \
-    persist.vendor.camera.multicam.hwsync=TRUE \
-    persist.vendor.camera.picturesize.limit.enable=false \
     persist.vendor.camera.privapp.list=com.android.camera \
     vendor.camera.aux.packagelist=com.transsion.camera,com.antutu.ABenchMark,com.android.camera

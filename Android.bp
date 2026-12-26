@@ -8,7 +8,7 @@ soong_namespace {
 
 android_app_import {
     name: "MiuiCamera",
-    owner: "tecno",
+    owner: "infinix",
     apk: "proprietary/system_ext/priv-app/MiuiCamera/MiuiCamera.apk",
     certificate: "platform",
     dex_preopt: {
@@ -24,7 +24,7 @@ android_app_import {
 
 android_app_import {
     name: "MiuiExtraPhoto",
-    owner: "tecno",
+    owner: "infinix",
     apk: "proprietary/system_ext/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
     certificate: "platform",
     dex_preopt: {
